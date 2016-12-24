@@ -1,1 +1,0 @@
-Hey! This wiki is read-only. If you've got something that needs to be changed, make an issue!
